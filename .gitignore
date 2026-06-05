@@ -1,0 +1,19 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Project local data (private face photos and cache)
+data/raw_faces/
+data/face_cache.pkl
+data/models/
+
+# IDE and System files
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
